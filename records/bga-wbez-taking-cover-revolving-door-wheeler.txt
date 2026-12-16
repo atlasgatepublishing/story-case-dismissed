@@ -1,0 +1,13 @@
+SOURCE CAPTURE
+Source: Better Government Association / WBEZ, "Taking Cover" investigation
+Page: "The Revolving Door: Troubled Officers Get Frequent Career Chances"
+URL: https://projects.bettergov.org/taking-cover/revolving-door.html
+Captured: December 15, 2026, via browser.open text fetch (page crawled 2026-12-16 02:42 UTC in the fetch result).
+This file holds the page's Dwayne Wheeler passages verbatim. The Case Dismissed story's Wheeler-history claims that rest on this page are carried by these passages.
+
+Wheeler passages (verbatim):
+"The revolving door for troubled officers also extends to western suburbs like Cicero and Maywood, where there have been a combined 10 police shootings.
+They included shootings by officer Don Garrity of Cicero and Maywood's Dwayne Wheeler.
+Wheeler is now chief of police in Kincaid, a small town near Springfield, following a law enforcement career in Chicago's suburbs marred by alcohol-related problems and a three-day suspension for his involvement in a high-speed chase over a traffic infraction.
+In 2007, Wheeler shot and killed an unarmed drug dealer who had just sold $20 worth of drugs to an undercover informant on Sept. 20, 2007. Wheeler told investigators he felt threatened by the suspect's moving car. Maywood paid the family a $500,000 civil liability settlement.
+Wheeler said the shooting was justified."
