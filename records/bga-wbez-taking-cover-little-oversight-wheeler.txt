@@ -1,0 +1,26 @@
+SOURCE CAPTURE
+Source: Better Government Association / WBEZ, "Taking Cover" investigation
+Page: "Failed Oversight Follows Suburban Police Shootings"
+URL: https://projects.bettergov.org/taking-cover/little-oversight.html
+Captured: December 15, 2026, via browser.open text fetch (page crawled 2026-12-16 02:42 UTC in the fetch result).
+This file holds the page's Dwayne Wheeler passages verbatim, plus the page's identifying opening. The Case Dismissed story's Wheeler-history claims that rest on this page are carried by these passages.
+
+Page opening (verbatim):
+"Failed Oversight Follows Suburban Police Shootings
+Police in suburban Cook County who shoot people under questionable circumstances do so with impunity, according to a review of every suburban police shooting over 13 years.
+A Better Government Association/WBEZ examination of 113 police shootings in suburban Cook since 2005 found none in which police brass or law enforcement counterparts thought discipline or criminal charges were warranted against the officers involved.
+This story is a joint project of the Better Government Association and WBEZ.
+In 2007, Dwayne Wheeler, then a Maywood police sergeant, shot and killed a suspect through the window of a moving car, an action law enforcement experts say is both ill-advised and dangerous. Wheeler is now the police chief in a small central Illinois town."
+
+Wheeler section (verbatim, closing section of the page):
+"Take the case of Dwayne Wheeler, a former Maywood sergeant who fatally shot a 35-year-old drug suspect in the head in 2007 following an undercover sting in which a police informant bought $20 in cocaine and heroin.
+As police converged on Fred Henderson's car in a gas station parking lot that September night after the deal, police said he tried to drive away, striking a van and a squad car. Wheeler opened fire into the moving car, hitting Henderson in the left side of his head, and then ran away from the careening Lexus.
+'We weren't out there to hurt nobody, okay?' Wheeler said in a recent interview. 'We were out there to rid the drugs off the streets of Maywood. We have done this hundreds of times without any incident.'
+The village of Maywood agreed to pay Henderson's family a $500,000 civil liability settlement. Wheeler's decades-long police career has been dotted with problems.
+In the months prior to the shooting, Wheeler was suspended for three days after engaging in a 100-mph chase over a traffic infraction in 2004. Two years after the shooting, he was fired from Maywood for not living within village limits.
+He was detained for 'suspicion of DUI' in Missouri the following year, and resigned from a police job in the Kane County community of Sleepy Hollow in July 2012, records show. That came days after a police officer in St. Charles, also in Kane County, discovered Wheeler asleep behind the wheel of a parked car. The records show he was suspected of intoxication with his hand laying on a .45 caliber handgun loaded with eight rounds of hollow point ammunition in the front passenger seat.
+The officer who found Wheeler took his gun, and another officer gave Wheeler a ride home, letting him go without charges, records show.
+'Pure and simple, this doesn't rise to our expectations of how this case should be handled,' said St. Charles Deputy Police Chief David Kintz, who is now a chief at a community college. 'There is no standing rule that just because he's an officer he gets treated differently. Everyone who reads this will come to the same conclusion. The answer is he should have been arrested.'
+Wheeler later got a job at the Cook County Medical Examiner's Office as an investigator. He now works as a police chief in Kincaid, a small town outside of Springfield, earning $47,000 a year.
+'The thing is you make bad decisions in life, and I have, and I admit to it,' Wheeler said. 'To me, it's not corruption. I made a bad decision, alcohol was involved, and I moved on in my life from that.'
+WBEZ criminal justice reporter Patrick Smith contributed to this report."
